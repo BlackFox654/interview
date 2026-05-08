@@ -1,0 +1,26 @@
+/* 
+1. Сделать колонки шириной 50% с отступом друг от друга 20px,
+   с корректным переносом на новую строку.
+
+ 2. Добавить border при наведении для .content,
+    так чтобы контент не сдвигался при наведении
+
+ Цвет границ любой, например #ffa94d
+*/
+
+body {
+  margin: 0;
+}
+
+.container {
+  width: 480px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.content {
+  background-color: #ffd8a8;
+  height: 50px;
+}

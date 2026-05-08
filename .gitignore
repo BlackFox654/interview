@@ -1,0 +1,10 @@
+/node_modules
+/src/*/*solution*
+
+#IDE
+/.idea
+/.vscod
+/.vs
+
+# macOS
+.DS_Store
